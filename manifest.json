@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "baseUrl": "https://raw.githubusercontent.com/YOUR-GITHUB-NAME/hrp-test/main/",
+  "files": [
+    {
+      "path": "hello.txt",
+      "sha256": "cd2eca3535741f27a8ae40c31b0c41d4057a7a7b912b33b9aed86485d1c84676"
+    }
+  ]
+}
