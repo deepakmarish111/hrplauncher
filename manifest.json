@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "baseUrl": "https://raw.githubusercontent.com/YOUR-GITHUB-NAME/hrp-test/main/",
+  "baseUrl": "https://raw.githubusercontent.com/deepakmarish111/hrplauncher/main/",
   "files": [
     {
       "path": "hello.txt",
